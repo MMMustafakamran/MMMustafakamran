@@ -1,22 +1,22 @@
 {
  "user": "MMMustafakamran",
- "fetched_at": "2026-12-13T21:27:09+00:00",
+ "fetched_at": "2026-12-15T01:31:21+00:00",
  "range": {
   "start": "2025-12-14",
-  "end": "2026-12-13"
+  "end": "2026-12-15"
  },
  "stats": {
-  "total": 4961,
-  "active_days": 188,
-  "current_streak": 71,
+  "total": 4975,
+  "active_days": 190,
+  "current_streak": 73,
   "current_streak_range": [
    "2026-10-04",
-   "2026-12-13"
+   "2026-12-15"
   ],
-  "longest_streak": 71,
+  "longest_streak": 73,
   "longest_streak_range": [
    "2026-10-04",
-   "2026-12-13"
+   "2026-12-15"
   ],
   "best_day": {
    "date": "2026-11-30",
@@ -35,7 +35,7 @@
    "2026-09": 964,
    "2026-10": 673,
    "2026-11": 1613,
-   "2026-12": 688
+   "2026-12": 702
   }
  },
  "days": [
@@ -1861,7 +1861,17 @@
   },
   {
    "date": "2026-12-13",
-   "count": 2,
+   "count": 3,
+   "level": 1
+  },
+  {
+   "date": "2026-12-14",
+   "count": 10,
+   "level": 1
+  },
+  {
+   "date": "2026-12-15",
+   "count": 3,
    "level": 1
   }
  ]
